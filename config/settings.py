@@ -6,7 +6,7 @@ Provides environment-driven configuration with robust validation and fallbacks.
 import os
 from typing import List
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from pydantic import Field
+from pydantic import Field, model_validator
 
 
 class Settings(BaseSettings):
@@ -27,6 +27,38 @@ class Settings(BaseSettings):
 
     # Hackathon Team Prefix (MANDATORY per Hackathon Manual Section 07)
     CONDENSE_TEAM_PREFIX: str = Field(default="", description="Assigned team prefix for Condense ACLs e.g. 'byte-runners'")
+
+    # Standard Condense / Kafka Broker Aliases (matches Condense example apps)
+    KAFKA_BROKERS: str = Field(default="", description="Kafka / Condense broker host:port")
+    KAFKA_TOPIC: str = Field(default="quantumx.vehicle_telemetry", description="Primary Kafka telemetry topic")
+    KAFKA_CLIENT_ID: str = Field(default="drivraksh-telemetry-producer", description="Kafka client identifier")
+    KAFKA_SASL_USERNAME: str = Field(default="", description="Kafka SASL username")
+    KAFKA_SASL_PASSWORD: str = Field(default="", description="Kafka SASL password")
+    KAFKA_SASL_MECHANISM: str = Field(default="SCRAM-SHA-512", description="Kafka SASL mechanism")
+    KAFKA_SSL: bool = Field(default=False, description="Enable SSL/TLS for Kafka connection")
+    SEND_INTERVAL_MS: int = Field(default=2000, description="Telemetry stream interval in milliseconds")
+
+    @model_validator(mode="after")
+    def _sync_kafka_and_condense_vars(self) -> "Settings":
+        """Allow either CONDENSE_* or standard Condense KAFKA_* env vars to configure the broker."""
+        if self.KAFKA_BROKERS and self.CONDENSE_BOOTSTRAP_SERVERS == "localhost:9092":
+            self.CONDENSE_BOOTSTRAP_SERVERS = self.KAFKA_BROKERS
+        elif not self.KAFKA_BROKERS:
+            self.KAFKA_BROKERS = self.CONDENSE_BOOTSTRAP_SERVERS
+
+        if self.KAFKA_SASL_USERNAME and not self.CONDENSE_API_KEY:
+            self.CONDENSE_API_KEY = self.KAFKA_SASL_USERNAME
+        elif not self.KAFKA_SASL_USERNAME:
+            self.KAFKA_SASL_USERNAME = self.CONDENSE_API_KEY
+
+        if self.KAFKA_SASL_PASSWORD and not self.CONDENSE_API_SECRET:
+            self.CONDENSE_API_SECRET = self.KAFKA_SASL_PASSWORD
+        elif not self.KAFKA_SASL_PASSWORD:
+            self.KAFKA_SASL_PASSWORD = self.CONDENSE_API_SECRET
+
+        if self.KAFKA_SASL_MECHANISM:
+            self.CONDENSE_SASL_MECHANISM = self.KAFKA_SASL_MECHANISM
+        return self
 
     # Kafka Topic Names (dynamically prefixed with team prefix if provided)
     @property
