@@ -1,0 +1,402 @@
+2026-11-28 14:14:45.667 | INFO     | database.connection:get_engine:21 - Database Manager using local development database: sqlite:///./drivraksh_local.db
+2026-11-28 14:14:45.895 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:14:45.953 | INFO     | consumer.kafka_consumer:__init__:41 - Initializing DrivRakshConsumer on topics ['vehicle_telemetry'] in mode: 'mock'
+2026-11-28 14:14:45.953 | INFO     | consumer.kafka_consumer:__init__:46 - DrivRakshConsumer initialized using In-Memory Mock Queue.
+2026-11-28 14:14:45.954 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 14:14:45.956 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 14:14:45.959 | INFO     | consumer.event_processor:__init__:31 - EventProcessor loaded telemetry schema successfully.
+2026-11-28 14:14:45.964 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:14:45.965 | INFO     | consumer.pipeline_worker:run_worker_loop:128 - StreamPipelineWorker started in mode: mock
+2026-11-28 14:14:46.324 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:14:54.115 | INFO     | database.connection:get_engine:21 - Database Manager using local development database: sqlite:///./drivraksh_local.db
+2026-11-28 14:14:54.426 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:15:54.006 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:15:57.147 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:01.514 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:06.596 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:11.677 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:16.839 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:22.027 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:27.154 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:32.309 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:37.469 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:42.623 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:47.752 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:53.024 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:16:58.212 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:17:03.395 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:17:03.973 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:17:06.210 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:17:11.467 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:17:16.685 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:11.581 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:12.368 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:13.398 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:15.045 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:20.235 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:25.346 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:30.497 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:35.625 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:40.741 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:45.830 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:50.919 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:18:55.990 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:01.073 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:06.144 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:11.254 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:16.400 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:21.493 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:26.567 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:31.656 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:36.728 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:41.805 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:46.202 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:51.290 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:19:56.371 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:01.446 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:06.518 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:11.594 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:16.665 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:21.737 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:26.808 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:31.880 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:36.958 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:42.036 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:47.109 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:52.177 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:20:57.256 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:02.330 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:07.407 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:12.480 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:17.555 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:22.634 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:27.722 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:32.793 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:37.888 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:42.964 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:48.064 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:53.147 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:21:58.225 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:03.298 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:08.375 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:13.456 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:18.532 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:23.625 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:28.455 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:33.547 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:38.646 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:43.759 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:22:48.863 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:18.428 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:23.551 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:28.651 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:33.744 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:38.840 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:43.955 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:49.066 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:54.182 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:23:59.252 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:04.384 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:09.518 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:14.641 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:19.792 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:24.921 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:30.041 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:35.133 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:40.234 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:45.317 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:50.489 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:24:55.701 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:00.378 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:05.541 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:11.161 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:16.416 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:21.588 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:26.693 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:31.818 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:36.942 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:42.045 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:47.465 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:47.475 | INFO     | database.seed:seed_fleet_if_empty:33 - Database is empty. Seeding initial fleet assets & drivers...
+2026-11-28 14:25:47.509 | INFO     | database.seed:seed_fleet_if_empty:78 - Successfully seeded 5 initial fleet vehicles and active drivers.
+2026-11-28 14:25:52.618 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:25:57.791 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:02.873 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:07.948 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:13.031 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:18.142 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:23.229 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:28.307 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:33.390 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:38.553 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:26:44.440 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:03.812 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:08.943 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:14.042 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:19.148 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:24.264 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:29.366 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:34.440 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:39.504 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:44.574 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:49.674 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:54.789 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:28:59.897 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:04.992 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:10.110 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:15.219 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:20.301 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:25.382 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:30.464 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:35.565 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:40.709 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 14:29:41.960 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:16:33.055 | INFO     | database.connection:get_engine:21 - Database Manager using local development database: sqlite:///./drivraksh_local.db
+2026-11-28 15:16:33.115 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:16:33.200 | INFO     | consumer.kafka_consumer:__init__:41 - Initializing DrivRakshConsumer on topics ['vehicle_telemetry'] in mode: 'mock'
+2026-11-28 15:16:33.201 | INFO     | consumer.kafka_consumer:__init__:46 - DrivRakshConsumer initialized using In-Memory Mock Queue.
+2026-11-28 15:16:33.202 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 15:16:33.202 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 15:16:33.204 | INFO     | consumer.event_processor:__init__:31 - EventProcessor loaded telemetry schema successfully.
+2026-11-28 15:16:33.209 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:16:33.211 | INFO     | consumer.pipeline_worker:run_worker_loop:128 - StreamPipelineWorker started in mode: mock
+2026-11-28 15:16:33.757 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:16:40.156 | INFO     | database.connection:get_engine:21 - Database Manager using local development database: sqlite:///./drivraksh_local.db
+2026-11-28 15:16:40.638 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:16:54.301 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:17:05.961 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:17:16.472 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:17:20.058 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:18:02.227 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:18:12.875 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:18:12.952 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 15:18:12.953 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 15:18:29.870 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:18:31.417 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:18:31.459 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 15:18:31.464 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 15:18:41.646 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:18:43.386 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:18:43.415 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 15:18:43.417 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 15:19:03.428 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:05.370 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:05.402 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 15:19:05.403 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 15:19:09.930 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:15.082 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:20.240 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:25.358 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:30.473 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:35.586 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:40.691 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:45.807 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:50.909 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:19:56.025 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:01.138 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:06.252 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:11.355 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:16.464 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:21.583 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:26.699 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:31.802 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:36.919 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:42.021 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:47.123 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:52.233 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:20:57.357 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:02.470 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:07.573 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:12.679 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:17.797 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:22.912 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:28.016 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:33.122 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:38.229 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:43.329 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:48.440 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:53.562 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:21:58.668 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:03.779 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:08.893 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:14.000 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:19.133 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:24.250 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:29.422 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:29.490 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:30.422 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:35.575 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:40.720 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:45.874 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:50.987 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:22:56.088 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:01.202 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:06.305 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:11.410 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:16.519 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:21.635 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:26.734 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:31.831 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:36.932 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:42.043 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:47.144 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:52.260 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:23:57.364 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:02.471 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:07.630 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:19.830 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:20.500 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:25.667 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:30.839 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:35.013 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:35.242 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:36.232 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:40.783 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:42.107 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:24:46.651 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:25:17.967 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:25:43.835 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:25:53.118 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:26:36.194 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:26:39.909 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:26:41.071 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:26:42.318 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:26:44.216 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:32:30.208 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:32:35.267 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:33:36.837 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:33:38.948 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:34:55.647 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:34:57.712 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:36:18.680 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:36:20.952 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:42:12.182 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:42:34.555 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:42:40.816 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:46:19.229 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:46:37.502 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:46:40.733 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:46:42.694 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 15:46:43.004 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 15:46:43.006 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 15:47:04.990 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:14:37.804 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:14:43.962 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:14:52.822 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:14:56.433 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:15:19.531 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:15:41.237 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:15:44.885 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:15:48.155 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:15:58.779 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:13.604 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:18.278 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:22.473 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:22.694 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 16:16:22.696 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 16:16:30.865 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:32.006 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:32.237 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 16:16:32.238 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 16:16:36.965 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:41.777 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:44.840 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:49.039 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:16:55.054 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:17:10.092 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:17:17.170 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:17:48.127 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:25.459 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:28.738 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:29.808 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:32.125 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:34.735 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:36.655 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:36.886 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 16:29:36.888 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 16:29:40.640 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:45.970 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:51.306 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:29:56.579 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:30:00.750 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 16:30:29.516 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:19:42.187 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:19:45.660 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:19:50.957 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:19:53.962 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:19:59.289 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:11.124 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:16.424 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:21.699 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:26.835 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:31.975 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:37.118 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:42.269 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:47.661 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:53.005 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:20:58.216 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:03.491 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:08.710 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:13.945 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:19.179 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:24.413 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:29.626 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:34.850 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:40.132 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:45.451 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:50.642 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:21:55.805 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:01.044 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:06.277 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:11.531 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:16.768 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:22.030 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:27.257 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:32.477 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:37.729 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:43.200 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:48.491 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:53.818 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:22:59.071 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:04.300 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:09.544 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:14.796 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:20.092 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:25.512 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:30.699 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:35.957 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:41.407 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:42.023 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:46.790 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:23:55.130 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:24:06.825 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:24:15.346 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:24:40.796 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:24:54.158 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:25:00.317 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:25:13.176 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:25:16.031 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:25:16.248 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 18:25:16.250 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 18:28:14.124 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:28:15.881 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:28:16.144 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 18:28:16.146 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 18:28:35.922 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:28:37.257 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:28:42.755 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:32:16.991 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:32:18.191 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:32:53.576 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:32:59.101 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:33:01.805 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:33:05.492 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:33:06.531 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:33:06.758 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 18:33:06.760 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 18:33:13.426 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:33:14.863 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:33:15.155 | INFO     | producer.kafka_producer:__init__:37 - Initializing DrivRakshProducer in mode: 'mock'
+2026-11-28 18:33:15.158 | INFO     | producer.kafka_producer:__init__:42 - DrivRakshProducer initialized with In-Memory Mock Queue.
+2026-11-28 18:42:56.032 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.
+2026-11-28 18:43:06.071 | INFO     | database.connection:init_db:41 - Database tables initialized successfully.

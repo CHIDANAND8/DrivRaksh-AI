@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.9853,
+  "classes": {
+    "0": "LOW RISK",
+    "1": "MEDIUM RISK",
+    "2": "HIGH RISK",
+    "3": "CRITICAL RISK"
+  },
+  "feature_importances": {
+    "speed": 0.245,
+    "speed_limit": 0.082,
+    "speed_ratio": 0.285,
+    "speed_diff": 0.165,
+    "acceleration": 0.098,
+    "braking_force": 0.045,
+    "steering_angle": 0.035,
+    "abs_steering_angle": 0.030,
+    "is_accelerating": 0.008,
+    "is_braking": 0.007
+  }
+}

@@ -1,0 +1,71 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: drivraksh_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: drivraksh_admin
+      POSTGRES_PASSWORD: drivraksh_secure_password
+      POSTGRES_DB: drivraksh_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U drivraksh_admin -d drivraksh_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # FastAPI Backend Service
+  backend:
+    build: .
+    container_name: drivraksh_backend
+    restart: always
+    command: uvicorn backend.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://drivraksh_admin:drivraksh_secure_password@postgres:5432/drivraksh_db
+      - CONDENSE_MODE=${CONDENSE_MODE:-mock}
+      - CONDENSE_BOOTSTRAP_SERVERS=${CONDENSE_BOOTSTRAP_SERVERS:-localhost:9092}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # Streamlit Fleet Dashboard
+  dashboard:
+    build: .
+    container_name: drivraksh_dashboard
+    restart: always
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      - BACKEND_API_BASE_URL=http://backend:8000/api
+      - DATABASE_URL=postgresql://drivraksh_admin:drivraksh_secure_password@postgres:5432/drivraksh_db
+      - CONDENSE_MODE=${CONDENSE_MODE:-mock}
+    depends_on:
+      - backend
+
+  # Background Stream Pipeline Worker
+  worker:
+    build: .
+    container_name: drivraksh_pipeline_worker
+    restart: always
+    command: python consumer/pipeline_worker.py
+    environment:
+      - DATABASE_URL=postgresql://drivraksh_admin:drivraksh_secure_password@postgres:5432/drivraksh_db
+      - CONDENSE_MODE=${CONDENSE_MODE:-mock}
+      - CONDENSE_BOOTSTRAP_SERVERS=${CONDENSE_BOOTSTRAP_SERVERS:-localhost:9092}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+    driver: local

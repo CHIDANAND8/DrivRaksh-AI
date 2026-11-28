@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VehicleTelemetry",
+  "description": "Standardized real-time vehicle telemetry event schema for DrivRaksh AI",
+  "type": "object",
+  "required": [
+    "event_id",
+    "driver_id",
+    "vehicle_id",
+    "timestamp",
+    "speed",
+    "speed_limit",
+    "acceleration",
+    "braking_force",
+    "steering_angle",
+    "latitude",
+    "longitude",
+    "scenario_type"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Unique identifier for the telemetry event"
+    },
+    "driver_id": {
+      "type": "string",
+      "description": "Unique identifier for the driver (e.g. DRV-1001)"
+    },
+    "vehicle_id": {
+      "type": "string",
+      "description": "Vehicle registration or asset identifier (e.g. VEH-501)"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 UTC timestamp of telemetry capture"
+    },
+    "speed": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 300,
+      "description": "Current vehicle speed in km/h"
+    },
+    "speed_limit": {
+      "type": "number",
+      "minimum": 10,
+      "maximum": 150,
+      "description": "Speed limit of the current road segment in km/h"
+    },
+    "acceleration": {
+      "type": "number",
+      "minimum": -15.0,
+      "maximum": 15.0,
+      "description": "Longitudinal acceleration in m/s^2 (+ for acceleration, - for deceleration)"
+    },
+    "braking_force": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "description": "Brake pedal application percentage (0.0 to 100.0%)"
+    },
+    "steering_angle": {
+      "type": "number",
+      "minimum": -180.0,
+      "maximum": 180.0,
+      "description": "Steering wheel angle in degrees (- for left, + for right)"
+    },
+    "latitude": {
+      "type": "number",
+      "minimum": -90.0,
+      "maximum": 90.0,
+      "description": "WGS84 GPS latitude"
+    },
+    "longitude": {
+      "type": "number",
+      "minimum": -180.0,
+      "maximum": 180.0,
+      "description": "WGS84 GPS longitude"
+    },
+    "scenario_type": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "overspeeding",
+        "harsh_braking",
+        "aggressive_acceleration",
+        "sharp_turning",
+        "mixed"
+      ],
+      "description": "Driving simulation scenario context tag"
+    }
+  }
+}
