@@ -76,6 +76,13 @@ class Settings(BaseSettings):
     HARSH_ACCEL_THRESHOLD_MS2: float = Field(default=3.8, description="Acceleration threshold in m/s^2 for harsh acceleration")
     SHARP_TURN_THRESHOLD_DEG: float = Field(default=35.0, description="Steering angle threshold in degrees for sharp turn")
 
+    # Optional Free-Tier LLM (NVIDIA NIM / Google AI Studio Gemini API)
+    NVIDIA_API_KEY: str = Field(default="", description="Optional NVIDIA NIM API key (nvapi-...) for AI Copilot")
+    NVIDIA_MODEL: str = Field(default="meta/llama-3.1-8b-instruct", description="NVIDIA NIM model name")
+    NVIDIA_BASE_URL: str = Field(default="https://integrate.api.nvidia.com/v1/chat/completions", description="NVIDIA NIM endpoint")
+    GEMINI_API_KEY: str = Field(default="", description="Optional Gemini API key for AI Copilot")
+    GEMINI_MODEL: str = Field(default="gemini-2.0-flash", description="Gemini model name")
+
     model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",

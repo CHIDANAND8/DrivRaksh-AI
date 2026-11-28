@@ -3,7 +3,7 @@ Pydantic API Request and Response Schemas for DrivRaksh AI FastAPI Backend.
 """
 
 from datetime import datetime
-from typing import List, Optional, Dict, Any
+from typing import List, Optional, Dict, Any, Literal
 from pydantic import BaseModel, Field
 
 
@@ -106,8 +106,39 @@ class AIChatIn(BaseModel):
     message: str = Field(..., min_length=1, max_length=1000)
 
 
+ValidTab = Literal[
+    "overview", "live", "drivers", "alerts",
+    "analytics", "events", "scenarios", "settings"
+]
+
+
+class AIQuickAction(BaseModel):
+    label: str = Field(..., min_length=1, max_length=60)
+    tab: ValidTab
+    vehicle_id: Optional[str] = None
+
+
+class AIMetricItem(BaseModel):
+    label: str = Field(..., min_length=1, max_length=40)
+    value: str = Field(..., min_length=1, max_length=60)
+
+
+class AIStructuredPayload(BaseModel):
+    summary: str = Field(..., min_length=1, max_length=600)
+    status_level: Literal["OK", "WARNING", "CRITICAL", "INFO"] = "INFO"
+    key_metrics: List[AIMetricItem] = Field(default_factory=list, max_length=6)
+    findings: List[str] = Field(default_factory=list, max_length=6)
+    recommended_steps: List[str] = Field(default_factory=list, max_length=6)
+    suggested_tab: ValidTab = "overview"
+    suggested_vehicle_id: Optional[str] = None
+    quick_actions: List[AIQuickAction] = Field(default_factory=list, max_length=4)
+
+
 class AIChatOut(BaseModel):
     reply: str
+    structured: AIStructuredPayload
+    model_used: str = "drivraksh-rule-engine"
+    validated: bool = True
     suggested_tab: Optional[str] = None
     suggested_vehicle_id: Optional[str] = None
-    quick_actions: List[Dict[str, str]] = []
+    quick_actions: List[AIQuickAction] = []

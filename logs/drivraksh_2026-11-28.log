@@ -447,3 +447,51 @@
 2026-11-28 20:56:59.938 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
 2026-11-28 20:56:59.982 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
 2026-11-28 20:57:00.129 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:29:13.768 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:29:13.825 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:29:13.949 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:29:17.016 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:29:17.063 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:29:17.206 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:30:02.298 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:30:02.346 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:30:02.476 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:30:04.662 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:30:04.704 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:30:04.839 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:30:19.843 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:30:19.885 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:30:19.999 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:31:13.805 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:31:13.858 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:31:14.004 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:31:18.079 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:31:18.127 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:31:18.254 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:36:57.040 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:36:57.086 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:36:57.194 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:41:44.169 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:41:44.219 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:41:44.336 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:42:04.040 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:42:04.091 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:42:04.201 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:46:01.141 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:46:01.190 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:46:01.310 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:46:03.340 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:46:03.391 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:46:03.560 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:46:40.294 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:46:40.354 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:46:40.508 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:46:42.916 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:46:42.974 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:46:43.135 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:48:38.986 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:48:39.074 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:48:39.292 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
+2026-11-28 21:49:29.638 | INFO     | database.connection:get_engine:27 - Database Manager attempting PostgreSQL connection: localhost:5432
+2026-11-28 21:49:29.682 | WARNING  | database.connection:get_engine:39 - PostgreSQL driver/server unavailable (No module named 'psycopg'). Automatically falling back to local SQLite database: sqlite:///./drivraksh_local.db
+2026-11-28 21:49:29.808 | INFO     | database.connection:init_db:51 - Database tables initialized successfully.
