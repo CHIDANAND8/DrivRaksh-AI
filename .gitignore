@@ -70,3 +70,11 @@ data/processed/*
 !data/processed/.gitkeep
 data/sample/*
 !data/sample/.gitkeep
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Logs
+logs/*.log
+!logs/.gitkeep

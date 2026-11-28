@@ -13,21 +13,31 @@ Base = declarative_base()
 
 
 def get_engine():
-    """Initializes SQLAlchemy engine based on configuration."""
+    """Initializes SQLAlchemy engine with automatic SQLite fallback if PostgreSQL driver is absent."""
     db_url = settings.DATABASE_URL
-    # If in mock mode or if Postgres is not reachable locally, support local SQLite fallback
-    if settings.CONDENSE_MODE == "mock" and not os.getenv("FORCE_POSTGRES"):
+
+    # If explicitly in mock mode or sqlite configured, use sqlite
+    if "sqlite" in db_url.lower() or settings.CONDENSE_MODE == "mock":
         db_url = settings.DATABASE_URL_MOCK
         app_logger.info(f"Database Manager using local development database: {db_url}")
         return create_engine(db_url, connect_args={"check_same_thread": False})
 
-    app_logger.info(f"Database Manager connecting to PostgreSQL at: {settings.POSTGRES_HOST}:{settings.POSTGRES_PORT}")
-    return create_engine(
-        db_url,
-        pool_size=10,
-        max_overflow=20,
-        pool_pre_ping=True
-    )
+    # Try connecting to Postgres; if driver (psycopg/psycopg2) is missing or server is down, fallback to SQLite
+    try:
+        app_logger.info(f"Database Manager attempting PostgreSQL connection: {settings.POSTGRES_HOST}:{settings.POSTGRES_PORT}")
+        eng = create_engine(
+            db_url,
+            pool_size=10,
+            max_overflow=20,
+            pool_pre_ping=True
+        )
+        # Test connection
+        with eng.connect():
+            pass
+        return eng
+    except Exception as e:
+        app_logger.warning(f"PostgreSQL driver/server unavailable ({e}). Automatically falling back to local SQLite database: {settings.DATABASE_URL_MOCK}")
+        return create_engine(settings.DATABASE_URL_MOCK, connect_args={"check_same_thread": False})
 
 
 engine = get_engine()

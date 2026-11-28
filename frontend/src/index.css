@@ -1,0 +1,104 @@
+:root {
+  --bg-primary: #070d18;
+  --bg-secondary: #0d1726;
+  --bg-card: #132238;
+  --border-color: #1e3354;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --cyan: #00e5ff;
+  --blue: #3b82f6;
+  --green: #10b981;
+  --yellow: #f59e0b;
+  --orange: #f97316;
+  --red: #ef4444;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: radial-gradient(ellipse at top right, #0f1c30 0%, #070d18 70%);
+  color: var(--text-main);
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ── Glass Card ── */
+.glass-card {
+  background: rgba(13, 23, 38, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.glass-card:hover {
+  border-color: rgba(0,229,255,0.25);
+  box-shadow: 0 6px 32px rgba(0,229,255,0.07);
+}
+
+/* ── Badges ── */
+.badge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.badge-low      { background: rgba(16,185,129,0.12); color: #34d399; border: 1px solid rgba(16,185,129,0.25); }
+.badge-medium   { background: rgba(245,158,11,0.12); color: #fbbf24; border: 1px solid rgba(245,158,11,0.25); }
+.badge-high     { background: rgba(249,115,22,0.12); color: #fb923c; border: 1px solid rgba(249,115,22,0.25); }
+.badge-critical { background: rgba(239,68,68,0.12);  color: #f87171; border: 1px solid rgba(239,68,68,0.25); animation: pulse-glow 2s infinite; }
+
+/* ── Animations ── */
+@keyframes pulse-glow {
+  0%,100% { box-shadow: 0 0 6px rgba(239,68,68,0.15); }
+  50%     { box-shadow: 0 0 16px rgba(239,68,68,0.5); }
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #060c18; }
+::-webkit-scrollbar-thumb { background: #1e3354; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #00e5ff; }
+
+/* ── Leaflet Dark Override ── */
+.leaflet-container {
+  background: #070d18 !important;
+  font-family: 'Inter', sans-serif !important;
+}
+/* Remove dark filter — let the real map tiles render clearly */
+.leaflet-tile-pane {
+  filter: none;
+}
+/* Style Leaflet zoom controls to match dark theme */
+.leaflet-control-zoom a {
+  background: #0c1626 !important;
+  color: #00e5ff !important;
+  border-color: #1e3354 !important;
+  font-weight: 700;
+}
+.leaflet-control-zoom a:hover {
+  background: #132238 !important;
+  color: #fff !important;
+}
+/* Style popups */
+.leaflet-popup-content-wrapper {
+  background: #fff !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5) !important;
+}
+.leaflet-popup-tip {
+  background: #fff !important;
+}
