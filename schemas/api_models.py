@@ -37,6 +37,10 @@ class DriverOut(BaseModel):
     phone_number: Optional[str] = None
     safety_score: float
     risk_level: str
+    total_events: int = 0
+    trips: int = 0
+    recommendation: Optional[str] = None
+    recommendations: List[str] = []
     created_at: datetime
 
     class Config:
@@ -96,3 +100,14 @@ class FleetOverviewOut(BaseModel):
     critical_alerts_count: int
     total_events_today: int
     streaming_mode: str
+
+
+class AIChatIn(BaseModel):
+    message: str = Field(..., min_length=1, max_length=1000)
+
+
+class AIChatOut(BaseModel):
+    reply: str
+    suggested_tab: Optional[str] = None
+    suggested_vehicle_id: Optional[str] = None
+    quick_actions: List[Dict[str, str]] = []
