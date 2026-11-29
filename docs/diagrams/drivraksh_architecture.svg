@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d18"/>
+      <stop offset="100%" stop-color="#0d1a2f"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#00e5ff"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#10b981"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="820" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="60" y="62" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="800">DrivRaksh AI — System Architecture</text>
+  <text x="60" y="92" fill="#94a3b8" font-family="Inter,Segoe UI,sans-serif" font-size="16">Predict Risk. Prevent Accidents. Protect Lives. | Condense Real-Time Telemetry &amp; AI Safety Platform</text>
+  <rect x="1110" y="42" width="230" height="36" rx="18" fill="#0f233f" stroke="#00e5ff" stroke-width="1.5"/>
+  <text x="1225" y="65" text-anchor="middle" fill="#00e5ff" font-family="monospace" font-size="14" font-weight="700">TEAM: quantumx</text>
+
+  <!-- Box 1: Telemetry Producer -->
+  <rect x="60" y="150" width="260" height="190" rx="14" fill="#0d1726" stroke="#3b82f6" stroke-width="2"/>
+  <text x="190" y="186" text-anchor="middle" fill="#3b82f6" font-family="Inter,sans-serif" font-size="13" font-weight="700">1. INGESTION LAYER</text>
+  <text x="190" y="214" text-anchor="middle" fill="#f8fafc" font-family="Inter,sans-serif" font-size="18" font-weight="800">Vehicle Simulator</text>
+  <text x="190" y="236" text-anchor="middle" fill="#94a3b8" font-family="Inter,sans-serif" font-size="13">&amp; Scenario Injector</text>
+  <text x="85" y="272" fill="#cbd5e1" font-family="monospace" font-size="12">• Speed / Speed Limit</text>
+  <text x="85" y="292" fill="#cbd5e1" font-family="monospace" font-size="12">• Accel &amp; Braking Force</text>
+  <text x="85" y="312" fill="#cbd5e1" font-family="monospace" font-size="12">• Steering Angle &amp; GPS</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="320" y1="245" x2="390" y2="245" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Box 2: Condense Kafka -->
+  <rect x="400" y="135" width="320" height="230" rx="14" fill="#0d1726" stroke="#00e5ff" stroke-width="2.5"/>
+  <text x="560" y="170" text-anchor="middle" fill="#00e5ff" font-family="Inter,sans-serif" font-size="13" font-weight="700">2. CONDENSE STREAMING</text>
+  <text x="560" y="198" text-anchor="middle" fill="#f8fafc" font-family="Inter,sans-serif" font-size="19" font-weight="800">Condense Kafka Broker</text>
+  <text x="560" y="220" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="12">SASL_PLAINTEXT / SCRAM-SHA-512</text>
+  <rect x="425" y="236" width="270" height="26" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="440" y="253" fill="#34d399" font-family="monospace" font-size="12">quantumx.vehicle_telemetry</text>
+  <rect x="425" y="268" width="270" height="26" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="440" y="285" fill="#fbbf24" font-family="monospace" font-size="12">quantumx.driver_events</text>
+  <rect x="425" y="300" width="270" height="26" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="440" y="317" fill="#f87171" font-family="monospace" font-size="12">quantumx.safety_alerts</text>
+  <rect x="425" y="332" width="270" height="26" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="440" y="349" fill="#00e5ff" font-family="monospace" font-size="12">quantumx.driver_risk_scores</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="720" y1="245" x2="790" y2="245" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Box 3: AI Engine -->
+  <rect x="800" y="150" width="270" height="190" rx="14" fill="#0d1726" stroke="#a855f7" stroke-width="2"/>
+  <text x="935" y="186" text-anchor="middle" fill="#c084fc" font-family="Inter,sans-serif" font-size="13" font-weight="700">3. AI ANALYSIS ENGINE</text>
+  <text x="935" y="214" text-anchor="middle" fill="#f8fafc" font-family="Inter,sans-serif" font-size="18" font-weight="800">Behaviour &amp; Risk AI</text>
+  <text x="825" y="254" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Rule &amp; ML Behaviour Detector</text>
+  <text x="825" y="278" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Dynamic 0–100 Risk Scorer</text>
+  <text x="825" y="302" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Coaching Recommendations</text>
+  <text x="825" y="326" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• NVIDIA NIM / Gemini Copilot</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="1070" y1="245" x2="1130" y2="245" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- Box 4: Database -->
+  <rect x="1140" y="150" width="200" height="190" rx="14" fill="#0d1726" stroke="#10b981" stroke-width="2"/>
+  <text x="1240" y="186" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-size="13" font-weight="700">4. PERSISTENCE</text>
+  <text x="1240" y="214" text-anchor="middle" fill="#f8fafc" font-family="Inter,sans-serif" font-size="18" font-weight="800">PostgreSQL</text>
+  <text x="1240" y="236" text-anchor="middle" fill="#94a3b8" font-family="Inter,sans-serif" font-size="12">(+ SQLite Auto-Fallback)</text>
+  <text x="1165" y="270" fill="#cbd5e1" font-family="monospace" font-size="12">• drivers &amp; vehicles</text>
+  <text x="1165" y="292" fill="#cbd5e1" font-family="monospace" font-size="12">• vehicle_telemetry</text>
+  <text x="1165" y="314" fill="#cbd5e1" font-family="monospace" font-size="12">• driver_risk_scores</text>
+  <text x="1165" y="334" fill="#cbd5e1" font-family="monospace" font-size="12">• safety_alerts</text>
+
+  <!-- Down arrows to FastAPI & Frontend -->
+  <line x1="935" y1="340" x2="935" y2="440" stroke="#a855f7" stroke-width="2.5" marker-end="url(#arrowPurple)"/>
+  <line x1="1240" y1="340" x2="1240" y2="440" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+
+  <!-- Box 5: FastAPI Backend -->
+  <rect x="800" y="450" width="540" height="125" rx="14" fill="#0d1726" stroke="#f59e0b" stroke-width="2"/>
+  <text x="1070" y="484" text-anchor="middle" fill="#fbbf24" font-family="Inter,sans-serif" font-size="13" font-weight="700">5. REST API &amp; VALIDATION LAYER</text>
+  <text x="1070" y="512" text-anchor="middle" fill="#f8fafc" font-family="Inter,sans-serif" font-size="19" font-weight="800">FastAPI + Pydantic + SQLAlchemy (:8000/api)</text>
+  <text x="1070" y="544" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13">/vehicles • /drivers (AI recs) • /telemetry • /events • /alerts • /analytics/overview • /ai/chat</text>
+
+  <!-- Arrow 5 -> 6 -->
+  <line x1="800" y1="512" x2="720" y2="512" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Box 6: React Frontend -->
+  <rect x="60" y="435" width="650" height="310" rx="14" fill="#0d1726" stroke="#00e5ff" stroke-width="2.5"/>
+  <text x="385" y="470" text-anchor="middle" fill="#00e5ff" font-family="Inter,sans-serif" font-size="13" font-weight="700">6. FLEET COMMAND CENTER</text>
+  <text x="385" y="498" text-anchor="middle" fill="#f8fafc" font-family="Inter,sans-serif" font-size="20" font-weight="800">React 18 + Vite Dashboard (:3000)</text>
+
+  <rect x="85" y="520" width="290" height="62" rx="8" fill="#081222" stroke="#1e3354"/>
+  <text x="102" y="545" fill="#00e5ff" font-family="Inter,sans-serif" font-size="14" font-weight="700">Live Monitoring Map</text>
+  <text x="102" y="566" fill="#94a3b8" font-family="Inter,sans-serif" font-size="12">Leaflet GPS + Click-to-Zoom Vehicle Cards</text>
+
+  <rect x="395" y="520" width="290" height="62" rx="8" fill="#081222" stroke="#1e3354"/>
+  <text x="412" y="545" fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="700">Driver Risk Profiles</text>
+  <text x="412" y="566" fill="#94a3b8" font-family="Inter,sans-serif" font-size="12">0–100 Score Rings + AI Coaching Tips</text>
+
+  <rect x="85" y="596" width="290" height="62" rx="8" fill="#081222" stroke="#1e3354"/>
+  <text x="102" y="621" fill="#f87171" font-family="Inter,sans-serif" font-size="14" font-weight="700">Safety Alerts &amp; Events Log</text>
+  <text x="102" y="642" fill="#94a3b8" font-family="Inter,sans-serif" font-size="12">CRITICAL/HIGH Interventions &amp; Audit Trail</text>
+
+  <rect x="395" y="596" width="290" height="62" rx="8" fill="#081222" stroke="#1e3354"/>
+  <text x="412" y="621" fill="#fbbf24" font-family="Inter,sans-serif" font-size="14" font-weight="700">Scenario Simulator</text>
+  <text x="412" y="642" fill="#94a3b8" font-family="Inter,sans-serif" font-size="12">Inject Overspeed, Harsh Brake, Sharp Turn</text>
+
+  <rect x="85" y="672" width="600" height="52" rx="8" fill="#0f233f" stroke="#00e5ff"/>
+  <text x="385" y="703" text-anchor="middle" fill="#f8fafc" font-family="Inter,sans-serif" font-size="14" font-weight="700">DrivRaksh AI Copilot Bot — Schema-Validated System Analysis &amp; Guided Operations</text>
+
+  <!-- Deployment Footer -->
+  <rect x="800" y="605" width="540" height="140" rx="14" fill="#0d1726" stroke="#1e3354" stroke-width="1.5"/>
+  <text x="1070" y="640" text-anchor="middle" fill="#94a3b8" font-family="Inter,sans-serif" font-size="13" font-weight="700">CONTAINERIZATION &amp; DEPLOYMENT</text>
+  <text x="830" y="672" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="14">• Dockerfile (Python 3.11-slim) &amp; Docker Compose</text>
+  <text x="830" y="698" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="14">• Condense Transform + Output Sink Connector</text>
+  <text x="830" y="724" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="14">• Environment-driven config (.env / condense_envs.json)</text>
+</svg>

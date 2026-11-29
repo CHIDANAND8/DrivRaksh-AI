@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d18"/>
+      <stop offset="100%" stop-color="#0d1a2f"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#00e5ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="720" fill="url(#bg2)"/>
+  <text x="60" y="62" fill="#f8fafc" font-family="Inter,Segoe UI,sans-serif" font-size="28" font-weight="800">DrivRaksh AI — Real-Time Event &amp; Risk Scoring Flow</text>
+  <text x="60" y="92" fill="#94a3b8" font-family="Inter,Segoe UI,sans-serif" font-size="15">End-to-End Condense Kafka Pipeline &amp; AI Decision Flow</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="140" width="260" height="150" rx="12" fill="#0d1726" stroke="#3b82f6" stroke-width="2"/>
+  <text x="80" y="172" fill="#3b82f6" font-family="Inter,sans-serif" font-size="12" font-weight="800">STEP 1 • TELEMETRY SOURCE</text>
+  <text x="80" y="198" fill="#f8fafc" font-family="Inter,sans-serif" font-size="17" font-weight="700">Simulator / Scenario UI</text>
+  <text x="80" y="226" fill="#cbd5e1" font-family="monospace" font-size="12">speed, speed_limit, accel,</text>
+  <text x="80" y="246" fill="#cbd5e1" font-family="monospace" font-size="12">braking_force, steering,</text>
+  <text x="80" y="266" fill="#cbd5e1" font-family="monospace" font-size="12">latitude, longitude</text>
+
+  <line x1="320" y1="215" x2="380" y2="215" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 2 -->
+  <rect x="390" y="140" width="270" height="150" rx="12" fill="#0d1726" stroke="#00e5ff" stroke-width="2"/>
+  <text x="410" y="172" fill="#00e5ff" font-family="Inter,sans-serif" font-size="12" font-weight="800">STEP 2 • CONDENSE INPUT</text>
+  <text x="410" y="198" fill="#f8fafc" font-family="Inter,sans-serif" font-size="17" font-weight="700">Kafka Topic</text>
+  <rect x="410" y="216" width="230" height="30" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="422" y="236" fill="#34d399" font-family="monospace" font-size="12">quantumx.vehicle_telemetry</text>
+  <text x="410" y="270" fill="#94a3b8" font-family="monospace" font-size="11">20.219.168.118:9093 (SCRAM-SHA-512)</text>
+
+  <line x1="660" y1="215" x2="720" y2="215" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 3 -->
+  <rect x="730" y="140" width="290" height="150" rx="12" fill="#0d1726" stroke="#f59e0b" stroke-width="2"/>
+  <text x="750" y="172" fill="#fbbf24" font-family="Inter,sans-serif" font-size="12" font-weight="800">STEP 3 • BEHAVIOUR DETECTOR</text>
+  <text x="750" y="198" fill="#f8fafc" font-family="Inter,sans-serif" font-size="17" font-weight="700">Infraction Thresholds</text>
+  <text x="750" y="224" fill="#cbd5e1" font-family="monospace" font-size="12">• Overspeeding: &gt; 110% limit</text>
+  <text x="750" y="244" fill="#cbd5e1" font-family="monospace" font-size="12">• Harsh Brake:  &lt; -4.5 m/s²</text>
+  <text x="750" y="264" fill="#cbd5e1" font-family="monospace" font-size="12">• Harsh Accel:  &gt; +3.8 m/s²</text>
+  <text x="750" y="282" fill="#cbd5e1" font-family="monospace" font-size="12">• Sharp Turn:   &gt; 35° angle</text>
+
+  <line x1="1020" y1="215" x2="1080" y2="215" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 4 -->
+  <rect x="1090" y="140" width="250" height="150" rx="12" fill="#0d1726" stroke="#ef4444" stroke-width="2"/>
+  <text x="1110" y="172" fill="#f87171" font-family="Inter,sans-serif" font-size="12" font-weight="800">STEP 4 • RISK SCORING</text>
+  <text x="1110" y="198" fill="#f8fafc" font-family="Inter,sans-serif" font-size="17" font-weight="700">0–100 Safety Score</text>
+  <text x="1110" y="226" fill="#10b981" font-family="monospace" font-size="12">90–100 : LOW RISK</text>
+  <text x="1110" y="246" fill="#f59e0b" font-family="monospace" font-size="12">70–89  : MEDIUM RISK</text>
+  <text x="1110" y="266" fill="#f97316" font-family="monospace" font-size="12">40–69  : HIGH RISK</text>
+  <text x="1110" y="284" fill="#ef4444" font-family="monospace" font-size="12">0–39   : CRITICAL RISK</text>
+
+  <!-- Vertical connector -->
+  <line x1="1215" y1="290" x2="1215" y2="380" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 5 -->
+  <rect x="880" y="390" width="460" height="165" rx="12" fill="#0d1726" stroke="#10b981" stroke-width="2"/>
+  <text x="905" y="422" fill="#34d399" font-family="Inter,sans-serif" font-size="12" font-weight="800">STEP 5 • CONDENSE OUTPUT TOPICS</text>
+  <rect x="905" y="438" width="410" height="28" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="920" y="457" fill="#fbbf24" font-family="monospace" font-size="12">quantumx.driver_events      (detected infractions)</text>
+  <rect x="905" y="474" width="410" height="28" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="920" y="493" fill="#f87171" font-family="monospace" font-size="12">quantumx.safety_alerts      (CRITICAL/HIGH alerts)</text>
+  <rect x="905" y="510" width="410" height="28" rx="6" fill="#081222" stroke="#1e3354"/>
+  <text x="920" y="529" fill="#00e5ff" font-family="monospace" font-size="12">quantumx.driver_risk_scores (0-100 risk snapshots)</text>
+
+  <line x1="880" y1="472" x2="810" y2="472" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 6 -->
+  <rect x="460" y="390" width="340" height="165" rx="12" fill="#0d1726" stroke="#a855f7" stroke-width="2"/>
+  <text x="485" y="422" fill="#c084fc" font-family="Inter,sans-serif" font-size="12" font-weight="800">STEP 6 • DATABASE &amp; API</text>
+  <text x="485" y="448" fill="#f8fafc" font-family="Inter,sans-serif" font-size="17" font-weight="700">PostgreSQL + FastAPI</text>
+  <text x="485" y="478" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Persists telemetry, events &amp; scores</text>
+  <text x="485" y="502" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Generates AI driver coaching tips</text>
+  <text x="485" y="526" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Powers Pydantic-validated AI Bot</text>
+
+  <line x1="460" y1="472" x2="390" y2="472" stroke="#00e5ff" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Step 7 -->
+  <rect x="60" y="390" width="320" height="165" rx="12" fill="#0d1726" stroke="#00e5ff" stroke-width="2"/>
+  <text x="85" y="422" fill="#00e5ff" font-family="Inter,sans-serif" font-size="12" font-weight="800">STEP 7 • FLEET DASHBOARD</text>
+  <text x="85" y="448" fill="#f8fafc" font-family="Inter,sans-serif" font-size="17" font-weight="700">Actionable Intelligence</text>
+  <text x="85" y="478" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Click-to-zoom Leaflet GPS Map</text>
+  <text x="85" y="502" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Driver Risk Profiles &amp; Coaching</text>
+  <text x="85" y="526" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="13">• Real-time Alerts &amp; AI Copilot</text>
+
+  <text x="60" y="640" fill="#64748b" font-family="Inter,sans-serif" font-size="13">DrivRaksh AI • Built for Condense Hackathon (Configure 2026)</text>
+</svg>
