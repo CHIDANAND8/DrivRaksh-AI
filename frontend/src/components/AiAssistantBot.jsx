@@ -252,10 +252,10 @@ export default function AiAssistantBot({
           position: 'fixed', bottom: 24, right: 24, zIndex: 2000,
           display: 'flex', alignItems: 'center', gap: 10,
           padding: '12px 18px', borderRadius: 999,
-          background: 'linear-gradient(135deg, #00e5ff, #3b82f6)',
-          color: '#070d18', fontWeight: 800, fontSize: '0.85rem',
+          background: '#10b981',
+          color: '#000000', fontWeight: 800, fontSize: '0.85rem',
           border: 'none', cursor: 'pointer',
-          boxShadow: '0 8px 28px rgba(0, 229, 255, 0.35)',
+          boxShadow: '0 8px 24px rgba(34, 197, 94, 0.3)',
         }}
       >
         <Bot size={18} />
@@ -281,8 +281,8 @@ export default function AiAssistantBot({
         <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
           <div style={{
             width: 30, height: 30, borderRadius: 8,
-            background: 'linear-gradient(135deg, #00e5ff, #3b82f6)',
-            display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#070d18',
+            background: '#10b981',
+            display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#000000',
           }}>
             <Bot size={17} />
           </div>
