@@ -4,6 +4,8 @@
 
 [Architecture Diagrams](docs/diagrams/drivraksh_diagrams.html) · [Condense Setup](docs/condense_setup.md) · [API Contract](docs/api_contract.md) · [Hackathon Presentation](docs/hackathon_presentation.md)
 
+![DrivRaksh AI Live Fleet Command Center & AI Copilot](docs/diagrams/drivraksh_live_dashboard.jpg)
+
 ---
 
 ## The problem
